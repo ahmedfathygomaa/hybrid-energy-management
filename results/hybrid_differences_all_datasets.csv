@@ -1,0 +1,9 @@
+comparison,data,hybrid,difference_eur_per_month,ci95_low,ci95_high,homes_cheaper,p_unadjusted,equivalent_within_0.25
+Hybrid - MPC without RL,"REFIT, phase 5 (17 homes, active power)",B2: MPC + residual PPO,-0.055,-0.183,0.104,11/17,0.122,True
+Hybrid - MPC without RL,"REFIT, phase 6 (17 homes, active power)",Hierarchical MPC + PPO,-0.045,-0.194,0.118,12/17,0.433,True
+Hybrid - MPC without RL,"IDEAL R (8 homes, real power)",Hierarchical MPC + PPO,0.015,-0.011,0.094,3/8,0.367,True
+Hybrid - MPC without RL,"IDEAL S (51 homes, apparent power)",Hierarchical MPC + PPO,0.002,-0.041,0.075,19/51,0.956,True
+Hybrid - reserve rule,"REFIT, phase 5 (17 homes, active power)",B2: MPC + residual PPO,-0.191,-0.450,0.107,12/17,0.080,False
+Hybrid - reserve rule,"REFIT, phase 6 (17 homes, active power)",Hierarchical MPC + PPO,0.026,-0.142,0.243,6/17,0.691,True
+Hybrid - reserve rule,"IDEAL R (8 homes, real power)",Hierarchical MPC + PPO,0.046,-0.012,0.177,2/8,0.141,True
+Hybrid - reserve rule,"IDEAL S (51 homes, apparent power)",Hierarchical MPC + PPO,0.028,-0.025,0.144,25/51,0.513,True

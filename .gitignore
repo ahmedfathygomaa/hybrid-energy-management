@@ -1,0 +1,36 @@
+# Raw data (download separately, see docs/DATA_AND_CHECKPOINTS.md)
+household_power_consumption.*
+CLEAN_REFIT_081116/
+CLEAN_REFIT_081116.*
+CLEAN_READ_ME_081116.txt
+MetaData_Tables.xlsx
+IDEAL/
+
+# Checkpoints and model files
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.npz
+
+# Archives
+*.zip
+*.7z
+*.gz
+
+# Local runs
+executed*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

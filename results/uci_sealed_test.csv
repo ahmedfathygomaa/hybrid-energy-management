@@ -1,0 +1,16 @@
+system,total_eur,total_seed_sd,saving_pct,saving_seed_sd
+Perfect-information bound (not implementable),278.63,0.00,9.08,0.00
+Adaptive rule,287.34,0.00,6.23,0.00
+LightGBM + PPO,288.95,3.73,5.71,1.22
+PPO without forecast,289.08,0.68,5.67,0.22
+TCN + PPO,289.11,1.55,5.66,0.50
+Fixed rule,289.49,0.00,5.53,0.00
+Peak-focused TCN + PPO (hybrid at that stage),289.51,2.52,5.53,0.82
+Calibrated TCN + PPO,289.81,2.22,5.43,0.73
+PPO with perfect forecast (reference),290.49,2.22,5.21,0.73
+"MPC, calibrated 90% quantile, peak target",291.97,0.00,4.72,0.00
+"MPC, point forecast, peak target",291.97,0.00,4.72,0.00
+TCN + TQC,293.36,3.30,4.27,1.08
+MPC with perfect 15-min forecast (reference),297.27,0.00,3.00,0.00
+No battery,306.44,0.00,0.00,0.00
+"MPC, point forecast",308.44,0.00,-0.65,0.00

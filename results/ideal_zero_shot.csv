@@ -1,0 +1,35 @@
+cohort,system,cost_eur_per_month,seed_sd,saving_pct,homes_cheaper_than_no_battery
+"IDEAL R (8 homes, real power)",Perfect-information bound (not implementable),36.238,,13.19,8/8
+"IDEAL R (8 homes, real power)",Reserve rule + PPO,36.905,0.014,11.60,8/8
+"IDEAL R (8 homes, real power)","Reserve rule, wide search",36.909,0.008,11.59,8/8
+"IDEAL R (8 homes, real power)","MPC (28-day profile, no RL)",36.912,0.012,11.58,8/8
+"IDEAL R (8 homes, real power)",Time-aware reserve rule,36.912,0.006,11.58,8/8
+"IDEAL R (8 homes, real power)",MPC (28-day profile) + PPO,36.930,0.022,11.54,8/8
+"IDEAL R (8 homes, real power)","MPC, wide search",36.940,0.010,11.51,8/8
+"IDEAL R (8 homes, real power)","MPC, wide search + PPO",36.941,0.011,11.51,8/8
+"IDEAL R (8 homes, real power)","MPC (neural forecast, no RL)",36.943,0.010,11.51,8/8
+"IDEAL R (8 homes, real power)",Hierarchical MPC + PPO (hybrid),36.958,0.023,11.47,8/8
+"IDEAL R (8 homes, real power)",B2: MPC + residual PPO (tuned on UCI),36.982,0.025,11.41,8/8
+"IDEAL R (8 homes, real power)",Reserve rule (tuned on UCI),37.004,,11.36,8/8
+"IDEAL R (8 homes, real power)",B2's MPC without RL (tuned on UCI),37.013,,11.34,8/8
+"IDEAL R (8 homes, real power)",Adaptive rule,37.793,0.019,9.47,8/8
+"IDEAL R (8 homes, real power)",Fixed peak target,37.798,0.020,9.46,8/8
+"IDEAL R (8 homes, real power)",Adaptive rule (tuned on UCI),38.207,,8.48,7/8
+"IDEAL R (8 homes, real power)",No battery,41.747,,0.00,0/8
+"IDEAL S (51 homes, apparent power)",Perfect-information bound (not implementable),48.375,,11.64,51/51
+"IDEAL S (51 homes, apparent power)","Reserve rule, wide search",49.417,0.013,9.73,51/51
+"IDEAL S (51 homes, apparent power)","MPC (28-day profile, no RL)",49.423,0.017,9.72,51/51
+"IDEAL S (51 homes, apparent power)","MPC, wide search + PPO",49.429,0.023,9.71,51/51
+"IDEAL S (51 homes, apparent power)",MPC (28-day profile) + PPO,49.429,0.024,9.71,51/51
+"IDEAL S (51 homes, apparent power)",Time-aware reserve rule,49.437,0.022,9.70,51/51
+"IDEAL S (51 homes, apparent power)",Reserve rule + PPO,49.446,0.027,9.68,51/51
+"IDEAL S (51 homes, apparent power)","MPC, wide search",49.460,0.063,9.66,51/51
+"IDEAL S (51 homes, apparent power)","MPC (neural forecast, no RL)",49.462,0.021,9.65,51/51
+"IDEAL S (51 homes, apparent power)",Hierarchical MPC + PPO (hybrid),49.465,0.027,9.65,51/51
+"IDEAL S (51 homes, apparent power)",B2: MPC + residual PPO (tuned on UCI),49.523,0.009,9.54,50/51
+"IDEAL S (51 homes, apparent power)",B2's MPC without RL (tuned on UCI),49.554,,9.48,50/51
+"IDEAL S (51 homes, apparent power)",Reserve rule (tuned on UCI),49.675,,9.26,49/51
+"IDEAL S (51 homes, apparent power)",Adaptive rule,50.282,0.014,8.15,49/51
+"IDEAL S (51 homes, apparent power)",Fixed peak target,50.298,0.036,8.12,50/51
+"IDEAL S (51 homes, apparent power)",Adaptive rule (tuned on UCI),50.906,,7.01,48/51
+"IDEAL S (51 homes, apparent power)",No battery,54.746,,0.00,0/51

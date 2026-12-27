@@ -1,0 +1,9 @@
+cohort,comparison,difference_eur_per_month,ci90_registered,ci90_shared_seed,ci90_shared_seed_and_calendar,equivalent_in_all_three,ci95_contains_0_in_all_three,common_seed_effect_p
+"IDEAL R (8 homes, real power)",Hybrid - MPC without RL,0.015,[-0.007; +0.064],[-0.008; +0.067],[-0.007; +0.068],True,True,0.480
+"IDEAL R (8 homes, real power)",Hybrid - reserve rule,0.046,[-0.007; +0.151],[-0.006; +0.151],[-0.005; +0.136],True,True,0.820
+"IDEAL R (8 homes, real power)",Hybrid - B2,-0.024,[-0.106; +0.063],[-0.104; +0.062],[-0.109; +0.057],True,True,0.390
+"IDEAL R (8 homes, real power)",MPC without RL - reserve rule,0.031,[-0.009; +0.109],[-0.008; +0.111],[-0.007; +0.101],True,True,0.800
+"IDEAL S (51 homes, apparent power)",Hybrid - MPC without RL,0.002,[-0.034; +0.055],[-0.035; +0.053],[-0.035; +0.050],True,True,0.530
+"IDEAL S (51 homes, apparent power)",Hybrid - reserve rule,0.028,[-0.020; +0.112],[-0.021; +0.108],[-0.021; +0.102],True,True,0.510
+"IDEAL S (51 homes, apparent power)",Hybrid - B2,-0.058,[-0.175; +0.103],[-0.174; +0.097],[-0.173; +0.093],True,True,0.320
+"IDEAL S (51 homes, apparent power)",MPC without RL - reserve rule,0.026,[-0.008; +0.077],[-0.010; +0.077],[-0.008; +0.073],True,True,0.080

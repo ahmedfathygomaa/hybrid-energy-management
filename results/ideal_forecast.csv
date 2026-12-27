@@ -1,0 +1,3 @@
+cohort,unit,nn_mae,nn_rmse,nn_r2,nn_coverage80_pct,profile_mae,profile_rmse
+"IDEAL R (8 homes, real power)",kW,0.131,0.323,0.112,78.975,0.148,0.326
+"IDEAL S (51 homes, apparent power)",kVA,0.190,0.419,0.148,80.191,0.224,0.431
